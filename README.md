@@ -2,7 +2,6 @@
 
 In this tutorial, we build a modern Todo application that showcases the power of Next.js 14 and Payload CMS.
 
-### Video - [Watch the video tutorial here!](https://youtu.be/v_ga0nzm-wU)
 
 Key Features:
 
